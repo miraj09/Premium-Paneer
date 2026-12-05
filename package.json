@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.83.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "description": "Premium Paneer \u2014 deshi salted paneer landing page. Next.js App Router, React 19, TypeScript, Tailwind CSS v4, Framer Motion.",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  },
+  "name": "premium-paneer-landing",
+  "private": true,
+  "scripts": {
+    "build": "next build --webpack",
+    "dev": "next dev",
+    "lint": "next lint",
+    "start": "next start"
+  },
+  "version": "1.0.0"
+}
