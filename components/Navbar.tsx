@@ -10,7 +10,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-ink/10 bg-cream/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <a href="#top" className="shrink-0" aria-label="Premium Paneer — back to top">
+        <a href="/" className="shrink-0" aria-label="Premium Paneer — home">
           <img
             src={site.logo}
             alt="Premium Paneer logo"
@@ -30,7 +30,7 @@ export default function Navbar() {
         </nav>
         <div className="flex items-center gap-2">
           <a
-            href="#order"
+            href="/#order"
             className="rounded-full bg-marigold px-4 py-2 text-xs font-bold whitespace-nowrap text-ink shadow-[3px_3px_0_#1c1917] transition hover:-translate-y-0.5 hover:bg-marigold-deep hover:text-white sm:px-5 sm:py-2.5 sm:text-sm"
           >
             {nav.cta}

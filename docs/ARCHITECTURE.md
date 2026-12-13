@@ -20,6 +20,7 @@
 app/
   layout.tsx      # fonts, metadata, <html lang="en">
   page.tsx        # composes the 10 sections in order, nothing else
+  offers/page.tsx # /offers — OffersHero, Referral, OrderCTA, Footer
   globals.css     # Tailwind import, @theme tokens, marquee keyframes,
                   # selection/focus styles, reduced-motion rules
 src/
@@ -35,6 +36,8 @@ src/
     SaltPicker.tsx# Low / Medium / High picker
     WaysToEat.tsx # 4 ways cards
     WhyPremium.tsx# 3 reasons
+    OffersHero.tsx # /offers hero — headline, deadline, wedges photo
+    Referral.tsx  # referral program section (Bangla, 3 steps)
     OrderCTA.tsx  # dark green order section
     Footer.tsx
 public/
