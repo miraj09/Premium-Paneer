@@ -243,6 +243,12 @@ export const offersPage = {
   imageAlt: "Wedges of Premium Paneer on a plate",
   sticker: "10% off, again & again",
   deadline: "Runs until 31 December 2026, 11:59 PM",
+  // Live countdown to the referral deadline, shown as DD:HH:MM.
+  // Asia/Dhaka offset is fixed (+06:00, no daylight saving).
+  countdownEndsAt: "2026-12-31T23:59:59+06:00",
+  countdownLabel: "Time remaining",
+  countdownUnits: ["Days", "Hours", "Mins"],
+  countdownEnded: "This offer has ended",
   metaTitle: "Offers — Premium Paneer",
   metaDescription:
     "Premium Paneer referral offer: buy once, get your unique code in the inbox, share it — every use earns you 10% off your next paneer order. Until 31 December 2026.",

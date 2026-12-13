@@ -1,8 +1,9 @@
 import { offersPage } from "@/src/data/content";
+import Countdown from "./Countdown";
 import Reveal from "./Reveal";
 
 /**
- * OffersHero — top of the /offers page: headline, deadline pill and
+ * OffersHero — top of the /offers page: headline, DD:HH:MM countdown and
  * the wedges photo with a sticker badge. Copy from `offersPage` in
  * src/data/content.ts; the offer itself is the Referral section below.
  */
@@ -23,9 +24,12 @@ export default function OffersHero() {
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <p className="mt-8 inline-block rounded-full border-2 border-ink bg-cream px-5 py-2 text-sm font-bold tracking-wide text-ink uppercase shadow-[3px_3px_0_#1c1917]">
-              {offersPage.deadline}
-            </p>
+            <div className="mt-8">
+              <Countdown />
+              <p className="mt-3 text-sm font-bold tracking-wide text-ink/70 uppercase">
+                {offersPage.deadline}
+              </p>
+            </div>
           </Reveal>
         </div>
 

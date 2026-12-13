@@ -16,7 +16,7 @@ word changes on the page, change it there — never in a component.
 | Salt section title, sub, all 3 levels | `salt` |
 | How-to-eat title + 4 ways | `ways` |
 | Why-premium title + 3 reasons | `why` |
-| Offers page hero, deadline, meta title/description | `offersPage` |
+| Offers page hero, deadline, countdown (DD:HH:MM to 31 Dec 2026 23:59 Dhaka), meta title/description | `offersPage` |
 | Referral section (Bangla steps, deadline, fine print) | `referral` |
 | Order title, sub, button labels, inbox note | `order` |
 | Footer note | `footer` |
