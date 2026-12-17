@@ -14,7 +14,9 @@ eaten raw or melted like cheese. Design direction is **Nomlet style**
 on scroll, then the melt sweeps across the screen; bold colour per
 section; kinetic Fraunces type; sticker badges. Sections: Navbar,
 Hero, Marquee, BlockMoment, Dishes, SaltPicker, WaysToEat,
-WhyPremium, OrderCTA, Footer. Orders happen in the Facebook /
+WhyPremium, OrderCTA, Footer. Plus an Offers page (`/offers`:
+OffersHero, Referral, OrderCTA, Footer) carrying the referral
+program (ends 31 Dec 2026 11:59 PM; referrer-only 10% off paneer). Orders happen in the Facebook /
 Instagram inbox — no cart, no checkout, no prices on the page.
 
 ## Commands

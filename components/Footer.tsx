@@ -28,7 +28,7 @@ export default function Footer() {
             </a>
           ))}
           <a
-            href="#order"
+            href="/#order"
             className="text-sm font-bold text-marigold transition hover:text-cream"
           >
             {nav.cta}

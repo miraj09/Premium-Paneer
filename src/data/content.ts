@@ -19,11 +19,14 @@ export const site = {
 };
 
 export const nav = {
+  // Home-section links carry the leading "/" so they also work from
+  // the /offers page, not just on the home page.
   links: [
-    { label: "Dishes", href: "#dishes" },
-    { label: "Salt", href: "#salt" },
-    { label: "How to eat", href: "#how-to-eat" },
-    { label: "Why premium", href: "#why" },
+    { label: "Dishes", href: "/#dishes" },
+    { label: "Salt", href: "/#salt" },
+    { label: "How to eat", href: "/#how-to-eat" },
+    { label: "Why premium", href: "/#why" },
+    { label: "Offers", href: "/offers" },
   ],
   cta: "Order in Inbox",
 };
@@ -230,6 +233,54 @@ export const why = {
   ],
   image: "/images/why-candle.jpg",
   imageAlt: "Sliced Premium Paneer on a wooden tray beside a lit candle",
+};
+
+export const offersPage = {
+  eyebrow: "Offers",
+  title: "Eat paneer. Earn your discount.",
+  sub: "One running offer right now — the referral program. Buy once, share your code, and every friend who orders with it earns you 10% off your next paneer.",
+  image: "/images/paneer-wedges.jpg",
+  imageAlt: "Wedges of Premium Paneer on a plate",
+  sticker: "10% off, again & again",
+  deadline: "Runs until 31 December 2026, 11:59 PM",
+  // Live countdown to the referral deadline, shown as DD:HH:MM.
+  // Asia/Dhaka offset is fixed (+06:00, no daylight saving).
+  countdownEndsAt: "2026-12-31T23:59:59+06:00",
+  countdownLabel: "Time remaining",
+  countdownUnits: ["Days", "Hours", "Mins"],
+  countdownEnded: "This offer has ended",
+  metaTitle: "Offers — Premium Paneer",
+  metaDescription:
+    "Premium Paneer referral offer: buy once, get your unique code in the inbox, share it — every use earns you 10% off your next paneer order. Until 31 December 2026.",
+};
+
+export const referral = {
+  // Referral program (launched 5 Dec 2026, ends 31 Dec 2026 11:59 PM).
+  // Mechanics per Miraz: unique code in inbox after first purchase;
+  // every use earns the REFERRER 10% off paneer on a next order;
+  // the friend gets no discount; one discount per order, never stacked.
+  eyebrow: "Referral program",
+  title: "পনির খেয়ে ছাড় পান!",
+  sub: "প্রথমবার প্রিমিয়াম পনির কিনলেই ইনবক্সে পাবেন আপনার নিজের ইউনিক রেফারেল কোড। কোড শেয়ার করুন যতজনের সাথে খুশি — প্রতিবার কেউ আপনার কোডে কিনলেই পনিরে ১০% ছাড় আপনার! যতবার, ততবার!",
+  steps: [
+    {
+      title: "১. প্রথম অর্ডার করুন",
+      description: "প্রথমবার পনির কিনলেই ইনবক্সে আপনার ইউনিক কোড পেয়ে যাবেন।",
+    },
+    {
+      title: "২. কোড শেয়ার করুন",
+      description: "বন্ধু-বান্ধব, পরিবার — যতজনের সাথে খুশি, কোনো লিমিট নেই।",
+    },
+    {
+      title: "৩. ১০% ছাড় পান",
+      description:
+        "কেউ আপনার কোডে কিনলেই পরের পনির অর্ডারে ১০% ছাড় আপনার — আমরা ইনবক্সে জানিয়ে দেব।",
+    },
+  ],
+  deadline: "⏰ অফার চলবে ৩১ ডিসেম্বর রাত ১১:৫৯ পর্যন্ত!",
+  finePrint:
+    "ছাড় শুধু পনিরের উপর, এবং ছাড়টি কোডের মালিকের জন্য। প্রতিটি কোড-ব্যবহারে একটি করে ছাড় — একটি অর্ডারে একটি ছাড়ই প্রযোজ্য, ছাড় জমিয়ে এক অর্ডারে ব্যবহার করা যাবে না।",
+  ctaLabel: "অর্ডার করতে ইনবক্স করুন",
 };
 
 export const order = {

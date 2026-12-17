@@ -16,6 +16,8 @@ word changes on the page, change it there — never in a component.
 | Salt section title, sub, all 3 levels | `salt` |
 | How-to-eat title + 4 ways | `ways` |
 | Why-premium title + 3 reasons | `why` |
+| Offers page hero, deadline, countdown (DD:HH:MM to 31 Dec 2026 23:59 Dhaka), meta title/description | `offersPage` |
+| Referral section (Bangla steps, deadline, fine print) | `referral` |
 | Order title, sub, button labels, inbox note | `order` |
 | Footer note | `footer` |
 
@@ -27,7 +29,7 @@ word changes on the page, change it there — never in a component.
 | `logo.jpg` (990×725) | Brand logo plaque, cropped from its wood background | Navbar, footer |
 | `paneer-tray.jpg` (945×1242) | Three paneer wheels on a tray | Block moment (secondary) |
 | `paneer-texture.jpg` (768×899) | Macro close-up of paneer texture | Block moment (main), Crumble way |
-| `paneer-wedges.jpg` (639×743) | Paneer wedges on plate, city view behind | Raw way |
+| `paneer-wedges.jpg` (639×743) | Paneer wedges on plate, city view behind | Raw way, Offers hero |
 | `dish-pasta.jpg` (768×879) | Fusilli baked with melted paneer | Dishes |
 | `dish-sandwich.jpg` (945×1027) | Triangle sandwich, melted paneer | Dishes |
 | `dish-biryani.jpg` (1600×2133) | Biryani with paneer slices | Dishes |

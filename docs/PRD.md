@@ -61,6 +61,14 @@ kinetic type, sticker badges. Adapted for paneer:
 | 9 | Order | Dark green CTA with pack photo — order in the inbox |
 | 10 | Footer | Wordmark, links, deshi note |
 
+**Offers page (`/offers`, added 2026-12-13):** Navbar → OffersHero →
+Referral → Order → Footer. The referral program (launched 5 Dec 2026,
+ends 31 Dec 2026 11:59 PM): first purchase earns a unique code in the
+inbox; every use earns the referrer 10% off paneer on a next order;
+the friend gets no discount; one discount per order, never stacked.
+Nav "Offers" links here; home-section nav links use `/#…` so they work
+from both pages.
+
 ## 6. Content rules
 
 - Every word on the page lives in `src/data/content.ts` — see
